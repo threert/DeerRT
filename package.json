@@ -1,0 +1,30 @@
+{
+  "name": "deer-in-the-woods",
+  "private": true,
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "assets": "node tools/assets.mjs",
+    "sounds": "node tools/sounds.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node tools/start.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@dgreenheck/ez-tree": "1.1.0",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.2.0",
+    "@gltf-transform/extensions": "^4.2.0",
+    "@gltf-transform/functions": "^4.2.0",
+    "@types/three": "0.188.0",
+    "meshoptimizer": "^0.25.0",
+    "sharp": "^0.35.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6"
+  }
+}

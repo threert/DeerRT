@@ -1,0 +1,10 @@
+{
+  "name": "Deer in the Woods",
+  "id": "land.meshy.deerinthewoods",
+  "version": "0.1.0",
+  "build": 1,
+  "entry": "index.html",
+  "renderer": "hybrid",
+  "input": { "touch": { "needs": ["input.touch"], "controls": "page" } },
+  "hybrid": { "quality": "high", "targetFps": 60, "renderScale": 0.67, "volumetricFog": true }
+}

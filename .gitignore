@@ -1,0 +1,6 @@
+node_modules
+dist
+.threert
+.cache
+out
+dist-desktop
